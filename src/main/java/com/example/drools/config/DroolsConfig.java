@@ -25,7 +25,8 @@ public class DroolsConfig {
         try {
             // ✅ LOAD EXCEL DECISION TABLE
         kfs.write(ResourceFactory.newClassPathResource("rules/offer.xls").setResourceType(org.kie.api.io.ResourceType.DTABLE));
-        kfs.write(ResourceFactory.newClassPathResource("rules/offerReason.xls").setResourceType(org.kie.api.io.ResourceType.DTABLE));
+        //kfs.write(ResourceFactory.newClassPathResource("rules/offerReason.xls").setResourceType(org.kie.api.io.ResourceType.DTABLE));
+        kfs.write(ResourceFactory.newClassPathResource("rules/AccountStatusRules.xls").setResourceType(org.kie.api.io.ResourceType.DTABLE));
 
             logger.info("✅ Loading Drools Excel decision table");
 
