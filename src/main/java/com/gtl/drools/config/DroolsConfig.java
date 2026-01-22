@@ -22,6 +22,7 @@ public class DroolsConfig {
         KieFileSystem kfs = ks.newKieFileSystem();
 
         try {
+<<<<<<< HEAD:src/main/java/com/gtl/drools/config/DroolsConfig.java
             //  LOAD EXCEL DECISION TABLE
             String rulesPath = "src/main/resources/rules";
             java.io.File rulesDir = new java.io.File(rulesPath);
@@ -33,6 +34,11 @@ public class DroolsConfig {
                     logger.info("Loaded decision table: {}", file.getName());
             }
         }
+=======
+            // ✅ LOAD EXCEL DECISION TABLE
+        kfs.write(ResourceFactory.newClassPathResource("rules/offer.xls").setResourceType(org.kie.api.io.ResourceType.DTABLE));
+        kfs.write(ResourceFactory.newClassPathResource("rules/offerReason.xls").setResourceType(org.kie.api.io.ResourceType.DTABLE));
+>>>>>>> parent of 55ec838 (Added AccountStatusRule EXCEL and its path):src/main/java/com/example/drools/config/DroolsConfig.java
 
             logger.info("Loading Drools Excel decision table");
 
